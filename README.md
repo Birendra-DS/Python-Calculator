@@ -86,7 +86,7 @@ Thanks for using our calculator
 Dedicated to continuous learning, Birendra enjoys building projects that enhance practical skills and help support educational goals.  
 
 Connect with Birendra on:  
-- [GitHub](https://github.com/your-github-profile)  
+- [GitHub](https://github.com/Birendra-DS/)  
 - [LinkedIn](www.linkedin.com/in/birendra-paul-iit2024)  
 
 Feel free to reach out for collaboration, feedback, or mentorship!
